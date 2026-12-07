@@ -22,7 +22,8 @@
    "url": "https://dl.ndl.go.jp/pid/1191033"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
+ "proofread_at": "2026-12-07",
  "license": {
   "text": "CC0 1.0"
  },
@@ -3591,7 +3592,7 @@
   "poems": 0,
   "editions": 1,
   "updated": "2026-12-07",
-  "updated_at": "2026-12-07T16:36:59+09:00",
+  "updated_at": "2026-12-07T16:51:39+09:00",
   "yaku": 147
  }
 }
